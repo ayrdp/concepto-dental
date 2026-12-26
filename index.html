@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Vori, clínica dental en el Eixample, Barcelona</title>
+<meta name="description" content="Concepto de web para una clínica dental inventada en el Eixample de Barcelona. Si hay que hacer una carilla o una corona, se parte del tono de tus dientes.">
+<meta name="theme-color" content="#3A1634">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="vori.css">
+<link rel="preload" as="image" type="image/avif" imagesrcset="img/portada-800.avif 800w, img/portada-1200.avif 1200w, img/portada-1500.avif 1500w, img/portada-1920.avif 1920w" imagesizes="(max-width:960px) 100vw, 50vw" fetchpriority="high">
+<script>document.documentElement.classList.add('js')</script>
+<script src="vori.js" defer></script>
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<p class="aviso" id="inicio">Diseño propio de Oberta. El negocio es inventado.</p>
+<header class="nav" id="cabecera">
+  <a class="logo" href="#inicio" aria-label="Vori, inicio">vori</a>
+  <nav aria-label="Principal"><a href="#visita">Primera visita</a><a href="#revision">Tratamientos</a><a href="#clinica">La clínica</a><a href="#preguntas">Preguntas</a></nav>
+  <div class="der"><a class="tel" href="#telefono">93 000 00 00</a><a class="bot" href="#cita">Pedir cita</a></div>
+  <button class="menu" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="menu">Menú</button>
+</header>
+<dialog id="menu" aria-label="Menú">
+  <div class="m-cab"><span class="logo" aria-hidden="true">vori</span><button type="button" data-cierra>Cerrar</button></div>
+  <nav aria-label="Menú"><a href="#visita">Primera visita</a><a href="#revision">Tratamientos</a><a href="#clinica">La clínica</a><a href="#preguntas">Preguntas</a></nav>
+  <div class="m-pie"><a href="#telefono">93 000 00 00</a><a class="bot" href="#cita">Pedir cita</a></div>
+</dialog>
+
+<main id="contenido" tabindex="-1">
+<section class="hero" aria-label="Portada">
+  <picture class="foto"><source type="image/avif" srcset="img/portada-800.avif 800w, img/portada-1200.avif 1200w, img/portada-1500.avif 1500w, img/portada-1920.avif 1920w" sizes="(max-width:960px) 100vw, 50vw"><img src="img/portada.jpg" width="1200" height="1800" alt="Mujer rubia con jersey claro, apoyada en una pared, que sonríe a la cámara" fetchpriority="high"></picture>
+  <h1 class="tit"><span>Tus dientes ya<br>tienen su color</span><span aria-hidden="true">Tus dientes ya<br>tienen su color</span></h1>
+  <p class="donde">Clínica dental<br>en el Eixample, Barcelona</p>
+  <p class="que">Si hay que hacer una carilla o una corona, partimos de ese tono.</p>
+</section>
+
+<section class="guia" id="guia" aria-labelledby="t-guia">
+  <div class="escena">
+    <picture class="foto"><source media="(max-width:960px) and (min-height:560px)" type="image/avif" srcset="img/boca-m-800.avif 800w, img/boca-m-1200.avif 1200w" sizes="100vw"><source media="(max-width:960px) and (min-height:560px)" srcset="img/boca-m.jpg"><source type="image/avif" srcset="img/boca-1100.avif 1100w, img/boca-1600.avif 1600w, img/boca-2400.avif 2400w" sizes="100vw"><img src="img/boca.jpg" width="1600" height="1018" alt="Una sonrisa muy de cerca: se ve que cada diente tiene su tono" loading="lazy" decoding="async"></picture>
+    <h2 id="t-guia">Ningún diente es blanco del todo</h2>
+    <p>La guía se pone junto a los tuyos y eliges con un espejo en la mano.</p>
+    <div class="panel" aria-hidden="true"></div>
+    <fieldset class="tira"><legend class="vh">Guía de tonos</legend><label class="pes"><input type="radio" name="tono" value="Avena"><picture><source type="image/avif" srcset="img/tono-avena-320.avif"><img src="img/tono-avena.webp" width="320" height="438" alt="" draggable="false" decoding="async"></picture><b>Avena</b></label><label class="pes"><input type="radio" name="tono" value="Almendra"><picture><source type="image/avif" srcset="img/tono-almendra-320.avif"><img src="img/tono-almendra.webp" width="320" height="438" alt="" draggable="false" decoding="async"></picture><b>Almendra</b></label><label class="pes"><input type="radio" name="tono" value="Lino"><picture><source type="image/avif" srcset="img/tono-lino-320.avif"><img src="img/tono-lino.webp" width="320" height="438" alt="" draggable="false" decoding="async"></picture><b>Lino</b></label><label class="pes"><input type="radio" name="tono" value="Hueso"><picture><source type="image/avif" srcset="img/tono-hueso-320.avif"><img src="img/tono-hueso.webp" width="320" height="438" alt="" draggable="false" decoding="async"></picture><b>Hueso</b></label><label class="pes"><input type="radio" name="tono" value="Nata" checked><picture><source type="image/avif" srcset="img/tono-nata-320.avif"><img src="img/tono-nata.webp" width="320" height="438" alt="" draggable="false" decoding="async"></picture><b>Nata</b></label><label class="pes"><input type="radio" name="tono" value="Arroz"><picture><source type="image/avif" srcset="img/tono-arroz-320.avif"><img src="img/tono-arroz.webp" width="320" height="438" alt="" draggable="false" decoding="async"></picture><b>Arroz</b></label></fieldset>
+  </div>
+</section>
+
+<section class="idea" aria-label="Cómo trabajamos">
+  <div><h2>Un diente nuevo canta cuando es más blanco que los de al lado.</h2><p class="gr">Por eso sacamos la guía de tonos antes de fabricar nada.</p></div>
+  <figure><picture><source type="image/avif" srcset="img/silla-800.avif 800w, img/silla-1300.avif 1300w" sizes="(max-width:960px) 140vw, 52vw"><img src="img/silla.jpg" width="800" height="600" alt="Un dentista y una paciente hablan sentados en la consulta" loading="lazy" decoding="async"></picture></figure>
+  <p>Un mismo dentista sigue tu caso, desde la primera visita hasta la última revisión.</p>
+</section>
+
+<section class="visita" id="visita" aria-labelledby="t-visita">
+  <h2 id="t-visita">La primera visita <br>es para mirar y hablar</h2>
+  <figure><picture><source type="image/avif" srcset="img/visita-900.avif 900w, img/visita-1500.avif 1500w, img/visita-2200.avif 2200w" sizes="(max-width:960px) 115vw, 75vw"><img src="img/visita.jpg" width="900" height="675" alt="El dentista enseña a una paciente la imagen de su boca en una pantalla" loading="lazy" decoding="async"></picture></figure>
+  <dl><div><dt>Nos cuentas</dt><dd>Qué te molesta, qué te da miedo y qué no quieres que te hagan.</dd></div><div><dt>Miramos</dt><dd>Boca, encías y una radiografía si hace falta. Lo ves en pantalla a la vez que nosotros.</dd></div><div><dt>Probamos el tono</dt><dd>Si vas a cambiar algún diente, apuntamos el tono en tu ficha.</dd></div><div><dt>Te explicamos</dt><dd>Qué corre prisa, qué puede esperar y qué no hace falta tocar.</dd></div></dl>
+</section>
+
+<section class="esp revision" id="revision" aria-labelledby="t-revision">
+  <picture class="foto"><source type="image/avif" srcset="img/revision-900.avif 900w, img/revision-1400.avif 1400w, img/revision-2200.avif 2200w" sizes="(max-width:960px) 230vw, 94vw"><img src="img/revision.jpg" width="900" height="599" alt="Mujer pelirroja con pecas, sonriendo, muy de cerca" loading="lazy" decoding="async"></picture>
+  <h2 class="tit" id="t-revision"><span>Revisión</span><span aria-hidden="true">Revisión</span></h2>
+  <div class="lado"><p>Por aquí se empieza, aunque vengas por otra cosa.</p><ul><li>Revisión con radiografía</li><li>Limpieza</li><li>Empastes y endodoncias</li><li>Encías</li></ul><dl class="cu"><div><dt>Visitas</dt><dd>Una. La limpieza puede ser el mismo día.</dd></div><div><dt>Decides tú</dt><dd>Qué se arregla ahora y qué puede esperar.</dd></div></dl></div>
+  <nav class="ind" aria-label="Tratamientos"><ul><li><a href="#revision" aria-current=true>Revisión</a></li><li><a href="#carillas">Carillas</a></li><li><a href="#implantes">Implantes</a></li><li><a href="#ortodoncia">Ortodoncia</a></li></ul></nav>
+  <a class="bot" href="#cita" data-motivo="Revisión" aria-label="Pedir cita para revisión">Pedir cita</a>
+</section>
+<section class="esp carillas" id="carillas" aria-labelledby="t-carillas">
+  <picture class="foto"><source type="image/avif" srcset="img/sonrisa-800.avif 800w, img/sonrisa-1440.avif 1440w" sizes="(max-width:960px) 100vw, 50vw"><img src="img/sonrisa.jpg" width="800" height="1200" alt="Sonrisa de una persona, de la nariz a la barbilla" loading="lazy" decoding="async"></picture><picture class="pieza"><source type="image/avif" srcset="img/pieza-carilla-800.avif 800w" sizes="(max-width:960px) 100vw, 350px"><img src="img/pieza-carilla.jpg" width="800" height="1200" alt="Una carilla de porcelana junto a un molde de dientes" loading="lazy" decoding="async"></picture>
+  <h2 class="tit" id="t-carillas"><span>Carillas</span><span aria-hidden="true">Carillas</span></h2>
+  <div class="lado"><p>Una lámina fina de porcelana que se pega sobre el diente. Sirve para cambiar forma, tamaño o color cuando el diente está sano.</p><ul><li>Carillas de porcelana</li><li>Carillas de composite</li><li>Blanqueamiento</li><li>Contorno de encía</li></ul><dl class="cu"><div><dt>Visitas</dt><dd>Suelen ser tres.</dd></div><div><dt>Decides tú</dt><dd>La forma, sobre un molde, antes de tocar tu diente.</dd></div></dl></div>
+  <nav class="ind" aria-label="Tratamientos"><ul><li><a href="#revision">Revisión</a></li><li><a href="#carillas" aria-current=true>Carillas</a></li><li><a href="#implantes">Implantes</a></li><li><a href="#ortodoncia">Ortodoncia</a></li></ul></nav>
+  <a class="bot" href="#cita" data-motivo="Carillas" aria-label="Pedir cita para carillas">Pedir cita</a>
+</section>
+<section class="esp implantes" id="implantes" aria-labelledby="t-implantes">
+  <picture class="foto"><source type="image/avif" srcset="img/implantes-800.avif 800w, img/implantes-1440.avif 1440w" sizes="(max-width:960px) 100vw, 50vw"><img src="img/implantes.jpg" width="800" height="1200" alt="Hombre con barba y ojos claros, sonriendo" loading="lazy" decoding="async"></picture><picture class="pieza"><source type="image/avif" srcset="img/pieza-implante-800.avif 800w" sizes="(max-width:960px) 100vw, 350px"><img src="img/pieza-implante.jpg" width="800" height="896" alt="Un implante: la corona arriba y el tornillo de titanio debajo" loading="lazy" decoding="async"></picture>
+  <h2 class="tit" id="t-implantes"><span>Implantes</span><span aria-hidden="true">Implantes</span></h2>
+  <div class="lado"><p>Un tornillo de titanio hace de raíz y encima va una corona hecha con el tono de los dientes vecinos.</p><ul><li>Un solo diente</li><li>Varios dientes y puentes</li><li>Arcada completa</li><li>Injerto de hueso</li></ul><dl class="cu"><div><dt>Visitas</dt><dd>Varias, repartidas en meses. El hueso necesita su tiempo.</dd></div><div><dt>Decides tú</dt><dd>Implante, puente o dejarlo como está.</dd></div></dl></div>
+  <nav class="ind" aria-label="Tratamientos"><ul><li><a href="#revision">Revisión</a></li><li><a href="#carillas">Carillas</a></li><li><a href="#implantes" aria-current=true>Implantes</a></li><li><a href="#ortodoncia">Ortodoncia</a></li></ul></nav>
+  <a class="bot" href="#cita" data-motivo="Implantes" aria-label="Pedir cita para implantes">Pedir cita</a>
+</section>
+<section class="esp ortodoncia" id="ortodoncia" aria-labelledby="t-ortodoncia">
+  <picture class="foto"><source type="image/avif" srcset="img/ortodoncia-800.avif 800w, img/ortodoncia-1440.avif 1440w" sizes="(max-width:960px) 100vw, 50vw"><img src="img/ortodoncia.jpg" width="800" height="1200" alt="Persona joven de ojos oscuros con una sonrisa ancha" loading="lazy" decoding="async"></picture><picture class="pieza"><source type="image/avif" srcset="img/pieza-alineador-800.avif 800w" sizes="(max-width:960px) 100vw, 350px"><img src="img/pieza-alineador.jpg" width="800" height="600" alt="Una férula transparente de ortodoncia" loading="lazy" decoding="async"></picture>
+  <h2 class="tit" id="t-ortodoncia"><span>Ortodoncia</span><span aria-hidden="true">Ortodoncia</span></h2>
+  <div class="lado"><p>Férulas transparentes que te quitas para comer y para lavarte los dientes. Se cambian en casa.</p><ul><li>Alineadores transparentes</li><li>Brackets de cerámica</li><li>Ortodoncia en adultos</li><li>Retenedores</li></ul><dl class="cu"><div><dt>Visitas</dt><dd>Una cada seis u ocho semanas.</dd></div><div><dt>Decides tú</dt><dd>Si te compensa mover los dientes o prefieres dejarlos así.</dd></div></dl></div>
+  <nav class="ind" aria-label="Tratamientos"><ul><li><a href="#revision">Revisión</a></li><li><a href="#carillas">Carillas</a></li><li><a href="#implantes">Implantes</a></li><li><a href="#ortodoncia" aria-current=true>Ortodoncia</a></li></ul></nav>
+  <a class="bot" href="#cita" data-motivo="Ortodoncia" aria-label="Pedir cita para ortodoncia">Pedir cita</a>
+</section>
+
+<section class="sala" id="clinica" aria-labelledby="t-clinica">
+  <picture class="foto"><source type="image/avif" srcset="img/sala-800.avif 800w, img/sala-1500.avif 1500w" sizes="(max-width:960px) 100vw, 59vw"><img src="img/sala.jpg" width="800" height="1164" alt="Una mujer lee sentada en una sala de espera pequeña y clara" loading="lazy" decoding="async"></picture>
+  <div class="tx"><h2 id="t-clinica">Una sala de espera donde cabe poca gente</h2><p>Dejamos margen entre visitas. Si vienes con nervios, dínoslo al pedir cita y empezamos hablando.</p>
+  <dl><div><dt>Dónde</dt><dd>Eixample, Barcelona</dd></div><div><dt>Metro</dt><dd>Girona, línea 4</dd></div><div><dt>Horario</dt><dd>De lunes a jueves, de 9:30 a 19:30<br>Viernes, de 9:30 a 15:00</dd></div></dl>
+  <a class="lin" href="https://www.google.com/maps/search/?api=1&amp;query=Eixample%2C%20Barcelona" target="_blank" rel="noopener">Cómo llegar<span class="vh"> (mapa del Eixample, se abre en otra pestaña)</span></a></div>
+</section>
+
+<section class="preg" id="preguntas" aria-labelledby="t-preg">
+  <h2 id="t-preg">Lo que nadie pregunta en voz alta</h2>
+  <div class="ls"><details open><summary>¿Duele?</summary><p>Se trabaja con anestesia local y te avisamos antes de cada paso. Si levantas la mano, paramos.</p></details>
+<details><summary>¿Hay que limar el diente para poner una carilla?</summary><p>A veces sí, muy poco, y a veces nada. Depende de cómo esté colocado el diente. Te lo enseñamos en un molde antes de tocar el tuyo.</p></details>
+<details><summary>¿Se puede pagar por partes?</summary><p>Sí. Se paga en cada visita lo que se ha hecho en ella.</p></details>
+<details><summary>¿Me vais a reñir si hace años que no voy?</summary><p>No. Miramos cómo está todo y empezamos por lo que corra prisa.</p></details>
+<details><summary>¿Y si al final no quiero hacerme nada?</summary><p>Te llevas la revisión hecha. No te vamos a llamar para insistir.</p></details>
+</div>
+</section>
+
+<section class="cita" id="cita" aria-labelledby="t-cita">
+  <h2 id="t-cita">Ven y lo miramos</h2>
+  <form novalidate>
+    <div class="campo"><label for="nombre">Nombre</label><input id="nombre" name="nombre" type="text" autocomplete="name" required aria-describedby="e-nombre"><p class="err" id="e-nombre"></p></div>
+    <div class="campo"><label for="tel">Teléfono</label><input id="tel" name="tel" type="tel" inputmode="tel" autocomplete="tel" required aria-describedby="e-tel"><p class="err" id="e-tel"></p></div>
+    <fieldset class="qu"><legend>Vengo por</legend><label><input type="radio" name="motivo" value="Revisión" checked><span>Revisión</span></label><label><input type="radio" name="motivo" value="Carillas"><span>Carillas</span></label><label><input type="radio" name="motivo" value="Implantes"><span>Implantes</span></label><label><input type="radio" name="motivo" value="Ortodoncia"><span>Ortodoncia</span></label><label><input type="radio" name="motivo" value="No lo sé todavía"><span>No lo sé todavía</span></label></fieldset>
+    <p class="tono" hidden>Tono apuntado: <b></b><button type="button">Quitar</button></p>
+    <div class="manda"><button class="bot" type="submit" disabled>Pedir cita</button><small>Te llamamos para darte día y hora.<br>Esto es una demostración: no se envía ni se guarda nada.</small></div>
+    <noscript><p>Para probar el formulario hace falta tener JavaScript activado.</p></noscript>
+  </form>
+  <div class="hecho" tabindex="-1" hidden><p class="gr">Hasta aquí llega la demostración.</p><p>No se ha enviado nada y tus datos no se han guardado. En la web de una clínica de verdad, ahora te llamarían para darte día y hora.</p><button type="button" class="lin">Volver al formulario</button></div>
+  <div class="dir"><p class="en">Te vas con el presupuesto por escrito y lo piensas en casa.</p>
+    <div id="telefono"><p>Si prefieres hablar ya</p><p class="num">93 000 00 00</p><a class="num" data-wa href="https://wa.me/?text=Hola%2C%20quiero%20pedir%20cita%20en%20Vori." target="_blank" rel="noopener">WhatsApp</a><small>El teléfono es de muestra y no llama a nadie.</small></div></div>
+</section>
+</main>
+
+<footer>
+  <a class="logo" href="index.html#inicio" aria-label="Vori, inicio">vori</a>
+  <p>Eixample, Barcelona</p>
+  <p>De lunes a jueves, de 9:30 a 19:30<br>Viernes, de 9:30 a 15:00</p>
+  <ul><li><a href="aviso-legal.html">Aviso legal</a></li><li><a href="privacidad.html">Privacidad</a></li><li><a href="cookies.html">Cookies</a></li></ul>
+  <p class="reg">Aquí va el número de registro sanitario de la clínica (espacio de ejemplo)</p>
+  <p class="con"><b>Diseño propio de Oberta. El negocio es inventado.</b> El teléfono, el horario, las visitas y los tratamientos son de muestra, y WhatsApp abre el mensaje escrito sin destinatario. Fotos de muestra (Unsplash).</p>
+</footer>
+<div class="barra"><a href="#telefono">Llamar</a><a href="#cita">Pedir cita</a></div>
+</body>
+</html>
